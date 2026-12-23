@@ -184,7 +184,7 @@ section {
 
 .nav-links {
   display: flex;
-  gap: 16px;
+  gap: 14px;
   overflow-x: auto;
   scrollbar-width: none;
   min-width: 0;
