@@ -1,8 +1,10 @@
-# Social Media, Meta Ads & AI Automation Proposal · Isaac Hall (`@isaac.hall031`)
+# Hookline Media · Growth Proposal for Isaac Hall (`@isaac.hall031`)
 
-Concise **2-page growth proposal** prepared for **Isaac Hall** (`isaachalllifecoaching.com`).
+Vercel-ready interactive growth proposal built by **Hookline Media** for **Isaac Hall** (`isaachalllifecoaching.com`).
 
-## Files
-- `Isaac_Hall_Growth_Proposal_2_Pages.pdf` — Print-ready 2-page PDF proposal
-- `Isaac_Hall_2_Page_Proposal.md` — Editable plain Markdown version
-- `index.html`, `styles.css`, `vercel.json` — Vercel-ready 2-page web proposal (with instant `Download / Print 2-Page PDF` button)
+## Structure
+- `index.html` — Full interactive proposal covering goals, services (SMM, Meta Ads, AI Automation), Instagram growth plan, Month 1 timeline, expected results (with estimate disclaimer & interactive calculator), past work placeholders, `$500` split pricing, requirements, and next steps
+- `styles.css` — Deep teal / coral / sand editorial stylesheet
+- `script.js` — Scroll reveal animations & live revenue preview math
+- `assets/client.jpg` & `assets/favicon.svg` — Client portrait & Hookline Media icon
+- `vercel.json` — Clean URLs & `noindex` headers
