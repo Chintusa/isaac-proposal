@@ -1023,45 +1023,6 @@ section {
   font-size: 14px;
 }
 
-/* Placeholders Past Work */
-.placeholder-grid {
-  display: grid;
-  grid-template-columns: repeat(3, 1fr);
-  gap: 16px;
-  margin-top: 40px;
-}
-
-.p-card {
-  padding: 26px;
-  border-radius: 20px;
-  background: var(--white);
-  border: 1.5px dashed var(--line);
-}
-
-.p-tag {
-  display: inline-block;
-  padding: 5px 10px;
-  border-radius: 999px;
-  background: var(--sand2);
-  color: var(--ink2);
-  font-size: 11.5px;
-  font-weight: 800;
-  text-transform: uppercase;
-  letter-spacing: 0.08em;
-}
-
-.p-card h3 {
-  font-family: var(--h);
-  font-size: 19px;
-  margin: 12px 0 8px;
-  color: var(--deep);
-}
-
-.p-card p {
-  color: var(--ink2);
-  font-size: 14.5px;
-}
-
 /* Pricing */
 .price {
   margin-top: 42px;
@@ -1244,7 +1205,7 @@ footer {
   .stats, .steps {
     grid-template-columns: 1fr 1fr;
   }
-  .vs, .pills, .placeholder-grid {
+  .vs, .pills {
     grid-template-columns: 1fr;
   }
   .path {
